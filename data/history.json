@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T22:03:51.205Z",
+ "generatedAt": "2026-11-30T20:38:10.814Z",
  "contributors": [
   "(ghost)",
   "Collin-GP",
@@ -14402,7 +14402,7 @@
    "week": "2026-W48",
    "weekStart": "2026-11-23",
    "workingDays": 3,
-   "partial": true,
+   "partial": false,
    "totals": {
     "prs": 155,
     "lines": 89838,
@@ -14666,6 +14666,194 @@
      }
     }
    ]
+  },
+  {
+   "week": "2026-W49",
+   "weekStart": "2026-11-30",
+   "workingDays": 1,
+   "partial": true,
+   "totals": {
+    "prs": 22,
+    "lines": 11360,
+    "addedLines": 7349,
+    "removedLines": 4011,
+    "addedRaw": 8483,
+    "deletedRaw": 4035,
+    "people": 9
+   },
+   "contributors": [
+    {
+     "login": "swain",
+     "prs": 4,
+     "lines": 5895,
+     "addedLines": 2473,
+     "removedLines": 3422,
+     "addedRaw": 3606,
+     "deletedRaw": 3446,
+     "repos": {
+      "ops": {
+       "prs": 2,
+       "lines": 3909,
+       "addedLines": 631,
+       "removedLines": 3278
+      },
+      "omni": {
+       "prs": 2,
+       "lines": 1986,
+       "addedLines": 1842,
+       "removedLines": 144
+      }
+     }
+    },
+    {
+     "login": "bryclevgp",
+     "prs": 4,
+     "lines": 2629,
+     "addedLines": 2321,
+     "removedLines": 308,
+     "addedRaw": 2321,
+     "deletedRaw": 308,
+     "repos": {
+      "omni": {
+       "prs": 4,
+       "lines": 2629,
+       "addedLines": 2321,
+       "removedLines": 308
+      }
+     }
+    },
+    {
+     "login": "datawithtristan",
+     "prs": 5,
+     "lines": 1035,
+     "addedLines": 957,
+     "removedLines": 78,
+     "addedRaw": 957,
+     "deletedRaw": 78,
+     "repos": {
+      "omni": {
+       "prs": 3,
+       "lines": 1001,
+       "addedLines": 935,
+       "removedLines": 66
+      },
+      "gp-data-platform": {
+       "prs": 2,
+       "lines": 34,
+       "addedLines": 22,
+       "removedLines": 12
+      }
+     }
+    },
+    {
+     "login": "danpelota",
+     "prs": 2,
+     "lines": 713,
+     "addedLines": 708,
+     "removedLines": 5,
+     "addedRaw": 709,
+     "deletedRaw": 5,
+     "repos": {
+      "omni": {
+       "prs": 2,
+       "lines": 713,
+       "addedLines": 708,
+       "removedLines": 5
+      }
+     }
+    },
+    {
+     "login": "dealvz",
+     "prs": 2,
+     "lines": 606,
+     "addedLines": 548,
+     "removedLines": 58,
+     "addedRaw": 548,
+     "deletedRaw": 58,
+     "repos": {
+      "omni": {
+       "prs": 2,
+       "lines": 606,
+       "addedLines": 548,
+       "removedLines": 58
+      }
+     }
+    },
+    {
+     "login": "vickiechiang",
+     "prs": 1,
+     "lines": 169,
+     "addedLines": 53,
+     "removedLines": 116,
+     "addedRaw": 53,
+     "deletedRaw": 116,
+     "repos": {
+      "omni": {
+       "prs": 1,
+       "lines": 169,
+       "addedLines": 53,
+       "removedLines": 116
+      }
+     }
+    },
+    {
+     "login": "emilybgoodpartyorg",
+     "prs": 1,
+     "lines": 140,
+     "addedLines": 130,
+     "removedLines": 10,
+     "addedRaw": 130,
+     "deletedRaw": 10,
+     "repos": {
+      "gp-seo": {
+       "prs": 1,
+       "lines": 140,
+       "addedLines": 130,
+       "removedLines": 10
+      }
+     }
+    },
+    {
+     "login": "hhkarimi",
+     "prs": 1,
+     "lines": 128,
+     "addedLines": 122,
+     "removedLines": 6,
+     "addedRaw": 122,
+     "deletedRaw": 6,
+     "repos": {
+      "gp-terraform-dataplatform": {
+       "prs": 1,
+       "lines": 128,
+       "addedLines": 122,
+       "removedLines": 6
+      }
+     }
+    },
+    {
+     "login": "sanjayr1",
+     "prs": 2,
+     "lines": 45,
+     "addedLines": 37,
+     "removedLines": 8,
+     "addedRaw": 37,
+     "deletedRaw": 8,
+     "repos": {
+      "gp-data-platform": {
+       "prs": 1,
+       "lines": 21,
+       "addedLines": 21,
+       "removedLines": 0
+      },
+      "gp-terraform-dataplatform": {
+       "prs": 1,
+       "lines": 24,
+       "addedLines": 16,
+       "removedLines": 8
+      }
+     }
+    }
+   ]
   }
  ],
  "bots": {
@@ -14682,10 +14870,10 @@
    "removedLines": 0
   },
   "omni-automaton": {
-   "prs": 36,
-   "lines": 203269,
-   "addedLines": 105088,
-   "removedLines": 98181
+   "prs": 37,
+   "lines": 216795,
+   "addedLines": 112045,
+   "removedLines": 104750
   },
   "github-actions": {
    "prs": 4,
