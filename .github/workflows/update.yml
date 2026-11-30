@@ -2,7 +2,8 @@ name: Update throughput
 
 on:
   schedule:
-    - cron: "0 22 * * *"
+    # Refresh after the UTC date rolls over, especially when a new ISO week starts on Monday.
+    - cron: "17 0 * * *"
   # Republish when the page or the pipeline changes, not just nightly. A push
   # made by this job's own GITHUB_TOKEN does not retrigger a workflow, so the
   # commit step below cannot loop back into here.
