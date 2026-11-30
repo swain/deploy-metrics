@@ -19,10 +19,8 @@ you touch classification logic.
 
 ## Viewing the dashboard
 
-This repo is private, and GitHub Pages is off. Making the repo private
-disabled Pages, because Pages from a private repo needs a paid GitHub plan.
-
-So there's no hosted URL. View the dashboard as a local file:
+Open the [published dashboard](https://swain.github.io/deploy-metrics/) or
+view it as a local file:
 
 ```bash
 npm run open
@@ -61,10 +59,11 @@ mix silently.
 
 ## Running nightly
 
-`.github/workflows/update.yml` runs the collector nightly via
-`workflow_dispatch`-capable cron, then commits the refreshed `data/` and
-`index.html` back to the branch. It needs the `GH_PAT` secret, which must
-have org read access to see PRs across all `thegoodparty` repos.
+`.github/workflows/update.yml` refreshes data at 00:17 UTC daily and accepts
+manual runs. The Monday refresh runs after the ISO week closes so the page
+does not keep showing the previous week as in progress on Monday. The workflow
+commits `data/` and `index.html` and publishes `index.html` to GitHub Pages.
+It needs the `GH_PAT` secret with read access to PRs across `thegoodparty`.
 
 GitHub disables scheduled workflows after 60 days without any repository
 activity. If the nightly job silently stops running, this is the first thing

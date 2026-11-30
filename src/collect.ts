@@ -20,10 +20,8 @@ const currentWeek = isoWeekKey(new Date().toISOString())
 const wanted = weeksBetween(START_WEEK, currentWeek)
 mkdirSync(WEEKS_DIR, { recursive: true })
 
-// The last time a week is fetched as "current" is Sunday 22:00 UTC, two hours
-// before the ISO week closes, so a merge in that window is never seen as
-// current and would otherwise be skipped forever once the file exists. Treat
-// the two most recent weeks as unsettled so both get refetched.
+// Refetch the previous week to capture merges between its last refresh and
+// the Monday UTC rollover before treating its cache as settled.
 const unsettled = new Set(wanted.slice(-2))
 
 const weeks = new Map<string, CachedPr[]>()

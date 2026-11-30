@@ -21,14 +21,9 @@ structurally dead, not merely stale.
 
 ## Audience and exposure
 
-A private instrument for one reader. The repo is private as of 2026-09-22.
-Making it private switched GitHub Pages off, because Pages from a private repo
-requires Pro or above; the dashboard is therefore opened as a local file.
-Nothing in the design depends on hosting: `index.html` reads a sibling JSON, so
-if Pages is ever re-enabled the same file serves unchanged.
-
-The data names individual colleagues by GitHub login. It stays in a private
-repo. It is not posted to Slack, not shared, and not used to evaluate anyone.
+The [dashboard](https://swain.github.io/deploy-metrics/) is published on
+GitHub Pages and includes individual GitHub logins. The Pages workflow ships
+only the rendered `index.html`.
 
 ## Non-goals
 
@@ -168,8 +163,8 @@ qualifying split are also refetched once, because the old combined count and
 raw whole-PR totals cannot recover it in general. Deleting `data/weeks/`
 rebuilds everything from scratch.
 
-Nightly on the existing cron. The first run backfills from 2026-01-05, about
-38 weeks, and takes roughly 25 minutes; subsequent runs take seconds.
+Daily at 00:17 UTC so Monday’s refresh closes the previous ISO week. The
+first run backfills from 2026-01-05; subsequent runs reuse the week cache.
 
 ## Dashboard
 
@@ -177,9 +172,8 @@ Nightly on the existing cron. The first run backfills from 2026-01-05, about
 with the data injected in place of a `/*__DATA__*/` marker. Both are committed.
 
 The data is **embedded rather than fetched**, because `fetch()` against a
-`file://` URL is blocked, and this dashboard is opened as a local file now that
-Pages is off. Embedding means double-clicking the file works, offline, with no
-server and no CDN. Charts are hand-rolled inline SVG for the same reason.
+`file://` URL is blocked. Embedding lets the same page work on GitHub Pages
+and when opened locally, without a server or CDN. Charts are inline SVG.
 
 Separate panels show qualifying lines added, lines removed, and pull requests
 per working day for the org and selected contributors. Range totals and the
