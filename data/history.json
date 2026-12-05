@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T01:04:20.527Z",
+ "generatedAt": "2026-12-05T07:42:52.399Z",
  "contributors": [
   "(ghost)",
   "Collin-GP",
@@ -25,6 +25,7 @@
   "melecia-gp",
   "nigel-gp",
   "oakinh",
+  "olly-goodparty",
   "patrick-tgp",
   "samuelgoodparty",
   "sanjayr1",
@@ -14673,29 +14674,29 @@
    "workingDays": 5,
    "partial": true,
    "totals": {
-    "prs": 207,
-    "lines": 142923,
-    "addedLines": 108180,
-    "removedLines": 34743,
-    "addedRaw": 109885,
-    "deletedRaw": 36067,
-    "people": 13
+    "prs": 245,
+    "lines": 204012,
+    "addedLines": 152586,
+    "removedLines": 51426,
+    "addedRaw": 154322,
+    "deletedRaw": 52752,
+    "people": 14
    },
    "contributors": [
     {
      "login": "swain",
-     "prs": 30,
-     "lines": 40919,
-     "addedLines": 27949,
-     "removedLines": 12970,
-     "addedRaw": 29096,
-     "deletedRaw": 12997,
+     "prs": 35,
+     "lines": 70020,
+     "addedLines": 42006,
+     "removedLines": 28014,
+     "addedRaw": 43153,
+     "deletedRaw": 28041,
      "repos": {
       "omni": {
-       "prs": 21,
-       "lines": 28085,
-       "addedLines": 24678,
-       "removedLines": 3407
+       "prs": 25,
+       "lines": 56483,
+       "addedLines": 38053,
+       "removedLines": 18430
       },
       "ops": {
        "prs": 5,
@@ -14704,10 +14705,10 @@
        "removedLines": 9436
       },
       "fleet": {
-       "prs": 3,
-       "lines": 1547,
-       "addedLines": 1424,
-       "removedLines": 123
+       "prs": 4,
+       "lines": 2250,
+       "addedLines": 2106,
+       "removedLines": 144
       },
       "gp-data-platform": {
        "prs": 1,
@@ -14719,75 +14720,92 @@
     },
     {
      "login": "datawithtristan",
-     "prs": 22,
-     "lines": 26350,
-     "addedLines": 13309,
-     "removedLines": 13041,
-     "addedRaw": 13309,
-     "deletedRaw": 13073,
+     "prs": 24,
+     "lines": 26830,
+     "addedLines": 13653,
+     "removedLines": 13177,
+     "addedRaw": 13653,
+     "deletedRaw": 13209,
      "repos": {
       "omni": {
-       "prs": 17,
-       "lines": 26178,
-       "addedLines": 13162,
-       "removedLines": 13016
+       "prs": 18,
+       "lines": 26565,
+       "addedLines": 13437,
+       "removedLines": 13128
       },
       "gp-data-platform": {
-       "prs": 5,
-       "lines": 172,
-       "addedLines": 147,
-       "removedLines": 25
+       "prs": 6,
+       "lines": 265,
+       "addedLines": 216,
+       "removedLines": 49
+      }
+     }
+    },
+    {
+     "login": "olly-goodparty",
+     "prs": 1,
+     "lines": 20902,
+     "addedLines": 20632,
+     "removedLines": 270,
+     "addedRaw": 20649,
+     "deletedRaw": 270,
+     "repos": {
+      "omni": {
+       "prs": 1,
+       "lines": 20902,
+       "addedLines": 20632,
+       "removedLines": 270
       }
      }
     },
     {
      "login": "bryclevgp",
-     "prs": 31,
-     "lines": 20190,
-     "addedLines": 18938,
-     "removedLines": 1252,
-     "addedRaw": 18938,
-     "deletedRaw": 1252,
+     "prs": 34,
+     "lines": 20863,
+     "addedLines": 19536,
+     "removedLines": 1327,
+     "addedRaw": 19536,
+     "deletedRaw": 1327,
      "repos": {
       "omni": {
-       "prs": 31,
-       "lines": 20190,
-       "addedLines": 18938,
-       "removedLines": 1252
+       "prs": 34,
+       "lines": 20863,
+       "addedLines": 19536,
+       "removedLines": 1327
       }
      }
     },
     {
      "login": "eugenebazdyriev",
-     "prs": 25,
-     "lines": 11537,
-     "addedLines": 10528,
-     "removedLines": 1009,
-     "addedRaw": 10815,
-     "deletedRaw": 1022,
+     "prs": 28,
+     "lines": 11659,
+     "addedLines": 10642,
+     "removedLines": 1017,
+     "addedRaw": 10929,
+     "deletedRaw": 1030,
      "repos": {
       "omni": {
-       "prs": 25,
-       "lines": 11537,
-       "addedLines": 10528,
-       "removedLines": 1009
+       "prs": 28,
+       "lines": 11659,
+       "addedLines": 10642,
+       "removedLines": 1017
       }
      }
     },
     {
      "login": "delegate-gp",
-     "prs": 12,
-     "lines": 9906,
-     "addedLines": 9088,
-     "removedLines": 818,
-     "addedRaw": 9109,
-     "deletedRaw": 818,
+     "prs": 15,
+     "lines": 10583,
+     "addedLines": 9722,
+     "removedLines": 861,
+     "addedRaw": 9743,
+     "deletedRaw": 861,
      "repos": {
       "omni": {
-       "prs": 1,
-       "lines": 210,
-       "addedLines": 201,
-       "removedLines": 9
+       "prs": 3,
+       "lines": 877,
+       "addedLines": 830,
+       "removedLines": 47
       },
       "ops": {
        "prs": 4,
@@ -14796,10 +14814,10 @@
        "removedLines": 688
       },
       "gp-pi": {
-       "prs": 6,
-       "lines": 679,
-       "addedLines": 591,
-       "removedLines": 88
+       "prs": 7,
+       "lines": 689,
+       "addedLines": 596,
+       "removedLines": 93
       },
       "gp-data-platform": {
        "prs": 1,
@@ -14811,18 +14829,18 @@
     },
     {
      "login": "sanjayr1",
-     "prs": 25,
-     "lines": 8902,
-     "addedLines": 7081,
-     "removedLines": 1821,
-     "addedRaw": 7081,
-     "deletedRaw": 1821,
+     "prs": 27,
+     "lines": 9244,
+     "addedLines": 7397,
+     "removedLines": 1847,
+     "addedRaw": 7397,
+     "deletedRaw": 1847,
      "repos": {
       "gp-data-platform": {
-       "prs": 19,
-       "lines": 6320,
-       "addedLines": 5608,
-       "removedLines": 712
+       "prs": 21,
+       "lines": 6662,
+       "addedLines": 5924,
+       "removedLines": 738
       },
       "gp-terraform-dataplatform": {
        "prs": 4,
@@ -14839,53 +14857,93 @@
      }
     },
     {
+     "login": "jagoda",
+     "prs": 11,
+     "lines": 8690,
+     "addedLines": 8068,
+     "removedLines": 622,
+     "addedRaw": 8081,
+     "deletedRaw": 623,
+     "repos": {
+      "ops": {
+       "prs": 9,
+       "lines": 7388,
+       "addedLines": 7081,
+       "removedLines": 307
+      },
+      "gp-pi": {
+       "prs": 2,
+       "lines": 1302,
+       "addedLines": 987,
+       "removedLines": 315
+      }
+     }
+    },
+    {
      "login": "dealvz",
-     "prs": 10,
-     "lines": 7447,
-     "addedLines": 6553,
-     "removedLines": 894,
-     "addedRaw": 6554,
-     "deletedRaw": 894,
+     "prs": 11,
+     "lines": 7936,
+     "addedLines": 7036,
+     "removedLines": 900,
+     "addedRaw": 7037,
+     "deletedRaw": 900,
      "repos": {
       "omni": {
-       "prs": 10,
-       "lines": 7447,
-       "addedLines": 6553,
-       "removedLines": 894
+       "prs": 11,
+       "lines": 7936,
+       "addedLines": 7036,
+       "removedLines": 900
       }
      }
     },
     {
      "login": "tomer-tgp",
-     "prs": 13,
-     "lines": 5067,
-     "addedLines": 4498,
-     "removedLines": 569,
-     "addedRaw": 4746,
-     "deletedRaw": 1821,
+     "prs": 19,
+     "lines": 5615,
+     "addedLines": 4974,
+     "removedLines": 641,
+     "addedRaw": 5223,
+     "deletedRaw": 1894,
      "repos": {
       "ops": {
-       "prs": 8,
-       "lines": 2402,
-       "addedLines": 2117,
-       "removedLines": 285
+       "prs": 12,
+       "lines": 2885,
+       "addedLines": 2546,
+       "removedLines": 339
       },
       "omni": {
-       "prs": 5,
-       "lines": 2665,
-       "addedLines": 2381,
-       "removedLines": 284
+       "prs": 7,
+       "lines": 2730,
+       "addedLines": 2428,
+       "removedLines": 302
+      }
+     }
+    },
+    {
+     "login": "vickiechiang",
+     "prs": 14,
+     "lines": 4517,
+     "addedLines": 2952,
+     "removedLines": 1565,
+     "addedRaw": 2952,
+     "deletedRaw": 1565,
+     "repos": {
+      "omni": {
+       "prs": 14,
+       "lines": 4517,
+       "addedLines": 2952,
+       "removedLines": 1565
       }
      }
     },
     {
      "login": "hhkarimi",
-     "prs": 10,
-     "lines": 3804,
-     "addedLines": 3257,
-     "removedLines": 547,
-     "addedRaw": 3257,
-     "deletedRaw": 547,
+     "prs": 13,
+     "lines": 4262,
+     "addedLines": 3651,
+     "removedLines": 611,
+     "addedRaw": 3651,
+     "deletedRaw": 611,
      "repos": {
       "gp-terraform-dataplatform": {
        "prs": 6,
@@ -14894,44 +14952,10 @@
        "removedLines": 260
       },
       "ops": {
-       "prs": 4,
-       "lines": 2738,
-       "addedLines": 2451,
-       "removedLines": 287
-      }
-     }
-    },
-    {
-     "login": "jagoda",
-     "prs": 3,
-     "lines": 3002,
-     "addedLines": 2899,
-     "removedLines": 103,
-     "addedRaw": 2899,
-     "deletedRaw": 103,
-     "repos": {
-      "ops": {
-       "prs": 3,
-       "lines": 3002,
-       "addedLines": 2899,
-       "removedLines": 103
-      }
-     }
-    },
-    {
-     "login": "vickiechiang",
-     "prs": 13,
-     "lines": 2908,
-     "addedLines": 1763,
-     "removedLines": 1145,
-     "addedRaw": 1763,
-     "deletedRaw": 1145,
-     "repos": {
-      "omni": {
-       "prs": 13,
-       "lines": 2908,
-       "addedLines": 1763,
-       "removedLines": 1145
+       "prs": 7,
+       "lines": 3196,
+       "addedLines": 2845,
+       "removedLines": 351
       }
      }
     },
