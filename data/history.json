@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T07:28:18.831Z",
+ "generatedAt": "2026-12-07T08:04:13.955Z",
  "contributors": [
   "(ghost)",
   "Collin-GP",
@@ -14672,14 +14672,14 @@
    "week": "2026-W49",
    "weekStart": "2026-11-30",
    "workingDays": 5,
-   "partial": true,
+   "partial": false,
    "totals": {
-    "prs": 253,
-    "lines": 280985,
-    "addedLines": 156091,
-    "removedLines": 124894,
-    "addedRaw": 157833,
-    "deletedRaw": 127098,
+    "prs": 254,
+    "lines": 281369,
+    "addedLines": 156452,
+    "removedLines": 124917,
+    "addedRaw": 158194,
+    "deletedRaw": 127121,
     "people": 14
    },
    "contributors": [
@@ -14881,18 +14881,18 @@
     },
     {
      "login": "dealvz",
-     "prs": 11,
-     "lines": 7936,
-     "addedLines": 7036,
-     "removedLines": 900,
-     "addedRaw": 7037,
-     "deletedRaw": 900,
+     "prs": 12,
+     "lines": 8320,
+     "addedLines": 7397,
+     "removedLines": 923,
+     "addedRaw": 7398,
+     "deletedRaw": 923,
      "repos": {
       "omni": {
-       "prs": 11,
-       "lines": 7936,
-       "addedLines": 7036,
-       "removedLines": 900
+       "prs": 12,
+       "lines": 8320,
+       "addedLines": 7397,
+       "removedLines": 923
       }
      }
     },
@@ -15008,6 +15008,57 @@
        "lines": 803,
        "addedLines": 742,
        "removedLines": 61
+      }
+     }
+    }
+   ]
+  },
+  {
+   "week": "2026-W50",
+   "weekStart": "2026-12-07",
+   "workingDays": 1,
+   "partial": true,
+   "totals": {
+    "prs": 2,
+    "lines": 296,
+    "addedLines": 264,
+    "removedLines": 32,
+    "addedRaw": 264,
+    "deletedRaw": 32,
+    "people": 2
+   },
+   "contributors": [
+    {
+     "login": "dealvz",
+     "prs": 1,
+     "lines": 273,
+     "addedLines": 241,
+     "removedLines": 32,
+     "addedRaw": 241,
+     "deletedRaw": 32,
+     "repos": {
+      "omni": {
+       "prs": 1,
+       "lines": 273,
+       "addedLines": 241,
+       "removedLines": 32
+      }
+     }
+    },
+    {
+     "login": "delegate-gp",
+     "prs": 1,
+     "lines": 23,
+     "addedLines": 23,
+     "removedLines": 0,
+     "addedRaw": 23,
+     "deletedRaw": 0,
+     "repos": {
+      "omni": {
+       "prs": 1,
+       "lines": 23,
+       "addedLines": 23,
+       "removedLines": 0
       }
      }
     }
