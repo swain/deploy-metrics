@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T13:26:19.165Z",
+ "generatedAt": "2026-12-14T13:59:47.913Z",
  "contributors": [
   "(ghost)",
   "Collin-GP",
@@ -15017,15 +15017,15 @@
    "week": "2026-W50",
    "weekStart": "2026-12-07",
    "workingDays": 5,
-   "partial": true,
+   "partial": false,
    "totals": {
-    "prs": 262,
-    "lines": 230490,
-    "addedLines": 115718,
-    "removedLines": 114772,
-    "addedRaw": 119475,
-    "deletedRaw": 122545,
-    "people": 14
+    "prs": 266,
+    "lines": 231991,
+    "addedLines": 116789,
+    "removedLines": 115202,
+    "addedRaw": 120546,
+    "deletedRaw": 122975,
+    "people": 15
    },
    "contributors": [
     {
@@ -15214,6 +15214,23 @@
      }
     },
     {
+     "login": "dealvz",
+     "prs": 18,
+     "lines": 6658,
+     "addedLines": 5821,
+     "removedLines": 837,
+     "addedRaw": 5822,
+     "deletedRaw": 837,
+     "repos": {
+      "omni": {
+       "prs": 18,
+       "lines": 6658,
+       "addedLines": 5821,
+       "removedLines": 837
+      }
+     }
+    },
+    {
      "login": "olly-goodparty",
      "prs": 7,
      "lines": 5427,
@@ -15227,23 +15244,6 @@
        "lines": 5427,
        "addedLines": 4526,
        "removedLines": 901
-      }
-     }
-    },
-    {
-     "login": "dealvz",
-     "prs": 16,
-     "lines": 5220,
-     "addedLines": 4809,
-     "removedLines": 411,
-     "addedRaw": 4810,
-     "deletedRaw": 411,
-     "repos": {
-      "omni": {
-       "prs": 16,
-       "lines": 5220,
-       "addedLines": 4809,
-       "removedLines": 411
       }
      }
     },
@@ -15334,6 +15334,23 @@
      }
     },
     {
+     "login": "melecia-gp",
+     "prs": 2,
+     "lines": 63,
+     "addedLines": 59,
+     "removedLines": 4,
+     "addedRaw": 59,
+     "deletedRaw": 4,
+     "repos": {
+      "omni": {
+       "prs": 2,
+       "lines": 63,
+       "addedLines": 59,
+       "removedLines": 4
+      }
+     }
+    },
+    {
      "login": "samuelgoodparty",
      "prs": 1,
      "lines": 36,
@@ -15347,6 +15364,91 @@
        "lines": 36,
        "addedLines": 17,
        "removedLines": 19
+      }
+     }
+    }
+   ]
+  },
+  {
+   "week": "2026-W51",
+   "weekStart": "2026-12-14",
+   "workingDays": 1,
+   "partial": true,
+   "totals": {
+    "prs": 9,
+    "lines": 2688,
+    "addedLines": 1933,
+    "removedLines": 755,
+    "addedRaw": 1933,
+    "deletedRaw": 756,
+    "people": 4
+   },
+   "contributors": [
+    {
+     "login": "swain",
+     "prs": 2,
+     "lines": 1014,
+     "addedLines": 347,
+     "removedLines": 667,
+     "addedRaw": 347,
+     "deletedRaw": 668,
+     "repos": {
+      "omni": {
+       "prs": 2,
+       "lines": 1014,
+       "addedLines": 347,
+       "removedLines": 667
+      }
+     }
+    },
+    {
+     "login": "tomer-tgp",
+     "prs": 2,
+     "lines": 974,
+     "addedLines": 943,
+     "removedLines": 31,
+     "addedRaw": 943,
+     "deletedRaw": 31,
+     "repos": {
+      "ops": {
+       "prs": 2,
+       "lines": 974,
+       "addedLines": 943,
+       "removedLines": 31
+      }
+     }
+    },
+    {
+     "login": "delegate-gp",
+     "prs": 4,
+     "lines": 602,
+     "addedLines": 572,
+     "removedLines": 30,
+     "addedRaw": 572,
+     "deletedRaw": 30,
+     "repos": {
+      "omni": {
+       "prs": 4,
+       "lines": 602,
+       "addedLines": 572,
+       "removedLines": 30
+      }
+     }
+    },
+    {
+     "login": "dealvz",
+     "prs": 1,
+     "lines": 98,
+     "addedLines": 71,
+     "removedLines": 27,
+     "addedRaw": 71,
+     "deletedRaw": 27,
+     "repos": {
+      "omni": {
+       "prs": 1,
+       "lines": 98,
+       "addedLines": 71,
+       "removedLines": 27
       }
      }
     }
@@ -15367,10 +15469,10 @@
    "removedLines": 0
   },
   "omni-automaton": {
-   "prs": 40,
-   "lines": 286418,
-   "addedLines": 146113,
-   "removedLines": 140305
+   "prs": 41,
+   "lines": 298146,
+   "addedLines": 152336,
+   "removedLines": 145810
   },
   "github-actions": {
    "prs": 4,
