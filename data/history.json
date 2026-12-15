@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T13:59:47.913Z",
+ "generatedAt": "2026-12-15T19:31:04.816Z",
  "contributors": [
   "(ghost)",
   "Collin-GP",
@@ -15372,18 +15372,87 @@
   {
    "week": "2026-W51",
    "weekStart": "2026-12-14",
-   "workingDays": 1,
+   "workingDays": 2,
    "partial": true,
    "totals": {
-    "prs": 9,
-    "lines": 2688,
-    "addedLines": 1933,
-    "removedLines": 755,
-    "addedRaw": 1933,
-    "deletedRaw": 756,
-    "people": 4
+    "prs": 71,
+    "lines": 27049,
+    "addedLines": 19679,
+    "removedLines": 7370,
+    "addedRaw": 19679,
+    "deletedRaw": 7371,
+    "people": 11
    },
    "contributors": [
+    {
+     "login": "bryclevgp",
+     "prs": 30,
+     "lines": 19589,
+     "addedLines": 13815,
+     "removedLines": 5774,
+     "addedRaw": 13815,
+     "deletedRaw": 5774,
+     "repos": {
+      "omni": {
+       "prs": 30,
+       "lines": 19589,
+       "addedLines": 13815,
+       "removedLines": 5774
+      }
+     }
+    },
+    {
+     "login": "hhkarimi",
+     "prs": 13,
+     "lines": 2581,
+     "addedLines": 2284,
+     "removedLines": 297,
+     "addedRaw": 2284,
+     "deletedRaw": 297,
+     "repos": {
+      "gp-terraform-dataplatform": {
+       "prs": 3,
+       "lines": 122,
+       "addedLines": 109,
+       "removedLines": 13
+      },
+      "omni": {
+       "prs": 6,
+       "lines": 1537,
+       "addedLines": 1356,
+       "removedLines": 181
+      },
+      "gp-data-platform": {
+       "prs": 4,
+       "lines": 922,
+       "addedLines": 819,
+       "removedLines": 103
+      }
+     }
+    },
+    {
+     "login": "delegate-gp",
+     "prs": 10,
+     "lines": 1764,
+     "addedLines": 1529,
+     "removedLines": 235,
+     "addedRaw": 1529,
+     "deletedRaw": 235,
+     "repos": {
+      "omni": {
+       "prs": 7,
+       "lines": 1163,
+       "addedLines": 1102,
+       "removedLines": 61
+      },
+      "ops": {
+       "prs": 3,
+       "lines": 601,
+       "addedLines": 427,
+       "removedLines": 174
+      }
+     }
+    },
     {
      "login": "swain",
      "prs": 2,
@@ -15419,19 +15488,42 @@
      }
     },
     {
-     "login": "delegate-gp",
+     "login": "jagoda",
      "prs": 4,
-     "lines": 602,
-     "addedLines": 572,
-     "removedLines": 30,
-     "addedRaw": 572,
-     "deletedRaw": 30,
+     "lines": 509,
+     "addedLines": 392,
+     "removedLines": 117,
+     "addedRaw": 392,
+     "deletedRaw": 117,
+     "repos": {
+      "ops": {
+       "prs": 3,
+       "lines": 485,
+       "addedLines": 373,
+       "removedLines": 112
+      },
+      "gp-pi": {
+       "prs": 1,
+       "lines": 24,
+       "addedLines": 19,
+       "removedLines": 5
+      }
+     }
+    },
+    {
+     "login": "eugenebazdyriev",
+     "prs": 3,
+     "lines": 348,
+     "addedLines": 176,
+     "removedLines": 172,
+     "addedRaw": 176,
+     "deletedRaw": 172,
      "repos": {
       "omni": {
-       "prs": 4,
-       "lines": 602,
-       "addedLines": 572,
-       "removedLines": 30
+       "prs": 3,
+       "lines": 348,
+       "addedLines": 176,
+       "removedLines": 172
       }
      }
     },
@@ -15449,6 +15541,57 @@
        "lines": 98,
        "addedLines": 71,
        "removedLines": 27
+      }
+     }
+    },
+    {
+     "login": "vickiechiang",
+     "prs": 4,
+     "lines": 73,
+     "addedLines": 37,
+     "removedLines": 36,
+     "addedRaw": 37,
+     "deletedRaw": 36,
+     "repos": {
+      "omni": {
+       "prs": 4,
+       "lines": 73,
+       "addedLines": 37,
+       "removedLines": 36
+      }
+     }
+    },
+    {
+     "login": "emilybgoodpartyorg",
+     "prs": 1,
+     "lines": 65,
+     "addedLines": 55,
+     "removedLines": 10,
+     "addedRaw": 55,
+     "deletedRaw": 10,
+     "repos": {
+      "gp-marketing": {
+       "prs": 1,
+       "lines": 65,
+       "addedLines": 55,
+       "removedLines": 10
+      }
+     }
+    },
+    {
+     "login": "danpelota",
+     "prs": 1,
+     "lines": 34,
+     "addedLines": 30,
+     "removedLines": 4,
+     "addedRaw": 30,
+     "deletedRaw": 4,
+     "repos": {
+      "gp-terraform-dataplatform": {
+       "prs": 1,
+       "lines": 34,
+       "addedLines": 30,
+       "removedLines": 4
       }
      }
     }
