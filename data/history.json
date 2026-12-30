@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T07:01:54.664Z",
+ "generatedAt": "2026-12-30T06:18:18.188Z",
  "contributors": [
   "(ghost)",
   "Collin-GP",
@@ -16074,18 +16074,53 @@
   {
    "week": "2026-W53",
    "weekStart": "2026-12-28",
-   "workingDays": 2,
+   "workingDays": 3,
    "partial": true,
    "totals": {
-    "prs": 0,
-    "lines": 0,
-    "addedLines": 0,
-    "removedLines": 0,
-    "addedRaw": 0,
-    "deletedRaw": 0,
-    "people": 0
+    "prs": 2,
+    "lines": 69,
+    "addedLines": 49,
+    "removedLines": 20,
+    "addedRaw": 49,
+    "deletedRaw": 20,
+    "people": 2
    },
-   "contributors": []
+   "contributors": [
+    {
+     "login": "delegate-gp",
+     "prs": 1,
+     "lines": 41,
+     "addedLines": 35,
+     "removedLines": 6,
+     "addedRaw": 35,
+     "deletedRaw": 6,
+     "repos": {
+      "ops": {
+       "prs": 1,
+       "lines": 41,
+       "addedLines": 35,
+       "removedLines": 6
+      }
+     }
+    },
+    {
+     "login": "swain",
+     "prs": 1,
+     "lines": 28,
+     "addedLines": 14,
+     "removedLines": 14,
+     "addedRaw": 14,
+     "deletedRaw": 14,
+     "repos": {
+      "omni": {
+       "prs": 1,
+       "lines": 28,
+       "addedLines": 14,
+       "removedLines": 14
+      }
+     }
+    }
+   ]
   }
  ],
  "bots": {
